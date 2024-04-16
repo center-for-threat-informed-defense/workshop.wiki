@@ -1,5 +1,3 @@
-# APAC ATT&CK Workshop
-
 These are materials to be used for the APAC ATT&CK Workshop held April 25-26 2024.
 
 ## Exercise 1
