@@ -16,11 +16,11 @@ Our mission is global, and we rely on cybersecurity practitioners around the wor
 
 ## Meet Us
 
-Come meet us in person at a variety of conference and workshop venues around the globe. Check out [Center Events](https://mitre-engenuity.org/cybersecurity/center-for-threat-informed-defense/apac-2024/) (TODO: update this link) and come hear us speak and join the conversation.
+Come meet us in person at a variety of conference and workshop venues around the globe. Check out [Center Events](https://mitre-engenuity.org/cybersecurity/center-for-threat-informed-defense/apac-2024/) (TODO: update this link), come hear us speak, and join the conversation.
 
 ## Code
 
-Each of our projects has an [open source repository](https://github.com/center-for-threat-informed-defense/) on GitHub. Click on the "Issues" tab to see what work is outstanding. If you find something you'd like to work on, leave a comment in that thread so we can discuss it. When you are finished with the work, submit it to us a pull request so that we can review and merge your changes into the project.
+Each of our projects has an [open source repository](https://github.com/center-for-threat-informed-defense/) on GitHub. Click on the "Issues" tab to see what work is outstanding. If you find something you'd like to work on, leave a comment in that thread so we can discuss it. When you are finished with the work, submit a pull request so that we can review and merge your changes into the project.
 
 # Project Contributions
 
