@@ -8,7 +8,7 @@ We are frequently asked how individual contributors can participate in the Cente
 
 ## Use the Work
 
-The most important way for individuals to contribute is to use the Center's work! Visit [Our Work](https://mitre-engenuity.org/cybersecurity/center-for-threat-informed-defense/our-work/) and find the projects that are most meaningful to your day-to-day work or that inspire you to learn a new topic within the cybersecurity field. Pick one of those projects and work with your colleagues to adopt it in your organization. If you run into any issues, leave an issue on the project GitHub or email us at ctid@mite-engenuity.org.
+The most important way for individuals to contribute is to use the Center's work! Visit [Our Work](https://mitre-engenuity.org/cybersecurity/center-for-threat-informed-defense/our-work/) and find the projects that are most meaningful to your day-to-day work or that inspire you to learn a new topic within the cybersecurity field. Pick one of those projects and work with your colleagues to adopt it in your organization. Send us your feedback on the work by emailing us at ctid@mite-engenuity.org.
 
 ## Spread the Word
 
@@ -16,7 +16,7 @@ Our mission is global, and we rely on cybersecurity practitioners around the wor
 
 ## Meet Us
 
-Come meet us in person at a variety of conference and workshop venues around the globe. Check out [Center Events](https://mitre-engenuity.org/cybersecurity/center-for-threat-informed-defense/apac-2024/) (TODO: update this link), come hear us speak, and join the conversation.
+The Center attends and hosts a variety of conferences and workshops around the globe. [Follow us on LinkedIn](https://www.linkedin.com/showcase/center-for-threat-informed-defense/) to see where we will be, come hear us speak, and join the conversation.
 
 ## Code
 
