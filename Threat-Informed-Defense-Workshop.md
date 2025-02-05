@@ -1,4 +1,4 @@
-These are materials to be used for the 2025 Threat Informed Defnese Workshop
+These are materials to be used for the 2025 Threat Informed Defense Workshop
 
 ## Workshop Resources
 * [Fake Threat Report](./Fake%20Threat%20Report.docx)
