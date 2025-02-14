@@ -1,4 +1,4 @@
-These are materials to be used for the Lloyds Training Day held October 24, 2024
+These are materials to be used for the Lloyds Training Day held 19 February, 2025
 
 ## Exercise 1
 
