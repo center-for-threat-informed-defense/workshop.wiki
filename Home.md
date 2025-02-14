@@ -1,6 +1,6 @@
 # Workshop Events
 
-* [Lloyds Training Day - Feb 2025](./Lloyds-training-day)
+* [Lloyds Training Day - Feb 2025](./Lloyds-Training-Day)
 * [Threat Informed Defense Workshop - Jan 2025](./Threat-Informed-Defense-Workshop)
 
 * [ATT&CKcon 5.0 Training Day - Oct 2024](./ATT&CKcon-5.0-Oct-2024)
