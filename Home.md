@@ -1,5 +1,5 @@
 # Workshop Events
-* [APAC ATT&CK - Mar 2025](./Threat-Informed-Defense-Workshop.md)
+* [APAC ATT&CK - Mar 2025](./Threat-Informed-Defense-Workshop)
 
 * [Threat Informed Defense Workshop - Jan 2025](./Threat-Informed-Defense-Workshop)
 
