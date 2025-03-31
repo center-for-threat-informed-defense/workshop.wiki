@@ -1,5 +1,7 @@
-# Workshop Events
-* [APAC ATT&CK - Mar 2025](./Threat-Informed-Defense-Workshop)
+# CTID Workshop Materials
+* [Build Robust Defenses: From Sensor Insights to Analytical Resilience](./Build-Robust-Defenses)
+
+* [INFORM Your Defense](./INFORM-your-Defense)
 
 * [Threat Informed Defense Workshop - Jan 2025](./Threat-Informed-Defense-Workshop)
 

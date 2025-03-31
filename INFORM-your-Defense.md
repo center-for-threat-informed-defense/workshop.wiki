@@ -1,4 +1,4 @@
-These materials are to be used for the 2025 APAC ATT&CK Training Day
+These materials are to be used for **INFORM your Defense** workshop. 
 
 * [INFORM Online Assessment](https://ctid.mitre.org/inform)
 * [Fake Threat Report](./Fake%20Threat%20Report.docx)
