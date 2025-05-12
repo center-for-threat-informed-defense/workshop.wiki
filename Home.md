@@ -1,5 +1,3 @@
 # CTID Workshop Materials
-* [Build Robust Defenses: From Sensor Insights to Analytical Resilience](./Build-Robust-Defenses)
 
-* [INFORM Your Defense](./INFORM-Your-Defense)
-
+This wiki contains materials used for the Center for Threat-Informed Defense trainings and workshops. Select your event in the pane to the right.
