@@ -25,3 +25,5 @@ Source: [APT39: An Iranian Cyber Espionage Group Focused on Personal Information
 
 * [Attack Flow Automatic Generation](https://github.com/user-attachments/files/20224513/Attack.Flow.Slides.Andrii.B.SOC.Prime.May.14.2025.pdf)
 * [ATT&CK Flow in IR Reporting.pdf](https://github.com/user-attachments/files/20224516/Threat-Informed.Defense.Training.-.14.May.2025.-.ATT.CK.Flow.in.IR.Reporting.pdf)
+* [EU ATT&CK Training - Lightning Talk on Attack Flow.pdf](https://github.com/user-attachments/files/20226125/EU.ATT.CK.Training.-.Lightning.Talk.on.Attack.Flow.pdf)
+
