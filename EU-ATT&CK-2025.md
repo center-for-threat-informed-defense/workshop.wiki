@@ -11,7 +11,7 @@ Source: [APT39: An Iranian Cyber Espionage Group Focused on Personal Information
 ### Building an Attack Flow
 
 * [Attack Flow Builder](https://center-for-threat-informed-defense.github.io/attack-flow/ui/)
-* [APT39 Iranian Cyber Espionage.afb](https://github.com/user-attachments/files/20224502/APT39.Iranian.Cyber.Espionage.afb.txt) – [Open](https://center-for-threat-informed-defense.github.io/attack-flow/ui/?src=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Ffiles%2F20224502%2FAPT39.Iranian.Cyber.Espionage.afb.txt) in Attack Flow Builder
+* [APT39 Iranian Cyber Espionage.afb](https://github.com/user-attachments/files/20224502/APT39.Iranian.Cyber.Espionage.afb.txt)
 * [ATT&CK Powered Suit](https://ctid.mitre.org/projects/attack-powered-suit/)
 
 ### Workshop Slides
