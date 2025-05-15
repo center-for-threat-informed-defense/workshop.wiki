@@ -11,4 +11,17 @@ Source: [APT39: An Iranian Cyber Espionage Group Focused on Personal Information
 ### Building an Attack Flow
 
 * [Attack Flow Builder](https://center-for-threat-informed-defense.github.io/attack-flow/ui/)
+* [APT39 Iranian Cyber Espionage.afb](https://github.com/user-attachments/files/20224502/APT39.Iranian.Cyber.Espionage.afb.txt)
 * [ATT&CK Powered Suit](https://ctid.mitre.org/projects/attack-powered-suit/)
+
+### Workshop Slides
+
+* [Attack Flow Workshop - 1 - Introduction to Attack Flow.pdf](https://github.com/user-attachments/files/20224457/Attack.Flow.Workshop.-.1.-.Introduction.to.Attack.Flow.pdf)
+* [Attack Flow Workshop - 2 - Tagging ATT&CK in Reports.pdf](https://github.com/user-attachments/files/20224461/Attack.Flow.Workshop.-.2.-.Tagging.ATT.CK.in.Reports.pdf)
+* [Attack Flow Workshop - 3 - Using Attack Flow Builder.pdf](https://github.com/user-attachments/files/20224476/Attack.Flow.Workshop.-.3.-.Using.Attack.Flow.Builder.pdf)
+* [Attack Flow Workshop - 4 - Building an Attack Flow.pdf](https://github.com/user-attachments/files/20224481/Attack.Flow.Workshop.-.4.-.Building.an.Attack.Flow.pdf)
+
+### Lightning Talks
+
+* [Attack Flow Automatic Generation](https://github.com/user-attachments/files/20224513/Attack.Flow.Slides.Andrii.B.SOC.Prime.May.14.2025.pdf)
+* [ATT&CK Flow in IR Reporting.pdf](https://github.com/user-attachments/files/20224516/Threat-Informed.Defense.Training.-.14.May.2025.-.ATT.CK.Flow.in.IR.Reporting.pdf)
