@@ -1,5 +1,7 @@
 These are materials to be used for **Build Robust Defenses: From Sensor Insights to Analytical Resilience** workshop. 
 
+[Level Up Your Analytics Presentation Deck](./level-up-your-analytics.pdf)
+
 ## Exercise 1
 
 * [Sensor Mappings Website](https://center-for-threat-informed-defense.github.io/sensor-mappings-to-attack/overview/)
